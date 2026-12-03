@@ -8,3 +8,5 @@ Community Touchpoints are open calls where the DevRel community meets to reconne
 - **Format:** a short show and tell from a community member, followed by group Q&A and discussion
 
 Learn more on the [Community Touchpoints page](https://dev-rel.org/community/touchpoints)
+
+Interested in hosting a session? Check out our [Touchpoint submission guidelines](submission-guidelines.md) and [submit your proposal](https://dev-rel.org/community/touchpoints/submit).
