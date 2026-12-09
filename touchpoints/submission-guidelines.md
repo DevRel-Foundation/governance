@@ -25,7 +25,7 @@ When submitting a session, please provide:
 
 - Sessions should focus on sharing experiences and knowledge rather than promoting a product or service.
 - Things that didn't work or lessons learned from experiments are just as valuable as successful examples.
-- Speakers should be comfortable with the Touchpoint being recorded and the recording shared publicly.
+- Speakers are encouraged to record their sessions, but recording is optional. We want people to feel comfortable sharing work in progress, experiments, and demos, even when they aren't ready to make them publicly available.
 - All speakers are expected to follow the [DRF Code of Conduct](https://github.com/DevRel-Foundation/governance/blob/main/code_of_conduct.md).
 
 ## Ready to share something?
